@@ -1,8 +1,8 @@
 ## 🌟 Analysis of the system 
 
-***
-
 The system is analyzed through a couple of diagrams to depict the procedures and interactions of various elements. It follows with DFD and Use Case diagram to exhibit the sequence of operations.
+
+***
 
 ### Data Flow Diagram
 
@@ -17,10 +17,9 @@ The system is analyzed through a couple of diagrams to depict the procedures and
 
 ## 🌟 System architecture 
 
-***
-
 The structure of the project is exhibited in a class diagram, illustrating the encapsulation and association of key classes, and the database, which stores information and associated relationships with it, is shown in an ER diagram.
 
+***
 
 ### Class Diagram
 
