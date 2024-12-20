@@ -92,11 +92,11 @@ The CIS successfully integrates advanced AI models with a robust web platform, s
 
 ## 🌟 Pages
 ***
-[Related Works](https://github.com/Ankon0048/CIS/wiki/Related-Works)
-[System Design](https://github.com/Ankon0048/CIS/wiki/System-Design)
-[Installation](https://github.com/Ankon0048/CIS/wiki/Installation)
-[Web Implementation](https://github.com/Ankon0048/CIS/wiki/Web-Implementation)
-[Model Implementation](https://github.com/Ankon0048/CIS/wiki/Model-Implementation)
+* [Related Works](https://github.com/Ankon0048/CIS/wiki/Related-Works)
+* [System Design](https://github.com/Ankon0048/CIS/wiki/System-Design)
+* [Installation](https://github.com/Ankon0048/CIS/wiki/Installation)
+* [Web Implementation](https://github.com/Ankon0048/CIS/wiki/Web-Implementation)
+* [Model Implementation](https://github.com/Ankon0048/CIS/wiki/Model-Implementation)
 
 ## 🌟 References 
 ***
