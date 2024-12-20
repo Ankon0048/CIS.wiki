@@ -72,7 +72,7 @@ The system implementation can divided into two parts, web implementation and mod
 |<img src="https://github.com/Ankon0048/CIS/blob/master/User%20choosing%20from%20varity%20of%20criminal%20who%20is%20the%20one%20that%20hijacked%20him.png" height="400px">|
 |-----------|
 
-* **Dashboard Updated:** Users select a criminal so the case status become OnGoing.
+* **Dashboard Updated:** Users select a criminal so the case status become OnGoing. It will be updated to Completed when police will take action against that criminal.
 
 |<img src="https://github.com/Ankon0048/CIS/blob/master/User%20Dashboard%20Updated%20as%20he%20select%20a%20criminal.png" height="400px">|
 |-----------|
