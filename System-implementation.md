@@ -48,6 +48,12 @@ The system implementation can divided into two parts, web implementation and mod
 |<img src="" height="600px">|
 |-----------|
 
+###  Suspect Identification
+
+* **Identify Criminals:** Users identify suspects from a selection of images and update their case accordingly.
+
+|<img src="" height="600px">|
+|-----------|
 
 ###  Emergency Requests
 
@@ -80,6 +86,16 @@ The system implementation can divided into two parts, web implementation and mod
 |<img src="" height="600px">|
 |-----------|
 
+* **Case Actions:** Police take action on identified suspects and notify users.
+
+|<img src="" height="600px">|
+|-----------|
+
+* **Police Advanced Search:** Police use advanced filters to search for cases by status and other criteria.
+
+|<img src="" height="600px">|
+|-----------|
+
 
 ###  Criminal Record Management
 
@@ -96,20 +112,7 @@ The system implementation can divided into two parts, web implementation and mod
 
 ###  Emergency Response
 
-* **Emergency Panel:** Police receive emergency requests and assign resources for immediate action.
-
-|<img src="" height="600px">|
-|-----------|
-
-* **Responding to Emergencies:** Officers locate the emergency and dispatch backup.
-
-|<img src="" height="600px">|
-|-----------|
-
-
-###  Suspect Identification
-
-* **Identify Criminals:** Users identify suspects from a selection of images and update their case accordingly.
+* **Responding to Emergencies:** Police receive emergency requests, locate the emergency and take immediate action.
 
 |<img src="" height="600px">|
 |-----------|
@@ -121,17 +124,6 @@ The system implementation can divided into two parts, web implementation and mod
 |<img src="" height="600px">|
 |-----------|
 
-###  Miscellaneous Screens
-
-* **Police Advanced Search:** Police use advanced filters to search for cases by status and other criteria.
-
-|<img src="" height="600px">|
-|-----------|
-
-* **Case Actions:** Police take action on identified suspects and notify users.
-
-|<img src="" height="600px">|
-|-----------|
 
 
 
