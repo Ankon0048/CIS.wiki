@@ -90,6 +90,13 @@ The CIS successfully integrates advanced AI models with a robust web platform, s
 * **Dataset Expansion:** Larger datasets for improved model accuracy.
 * **Multi-Platform Availability:** Mobile app integration for broader accessibility.
 
+## 🌟 Pages
+***
+[Related Works](https://github.com/Ankon0048/CIS/wiki/Related-Works)
+[System Design](https://github.com/Ankon0048/CIS/wiki/System-Design)
+[Web Implementation](https://github.com/Ankon0048/CIS/wiki/Web-Implementation)
+[Model Implementation](https://github.com/Ankon0048/CIS/wiki/Model-Implementation)
+
 ## 🌟 References 
 ***
 
